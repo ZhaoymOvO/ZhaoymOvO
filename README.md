@@ -28,87 +28,32 @@
 
 ### 編程語言
 
-<!-- <style>
-    .lang {
-        display: inline-block;
-        padding: 0 6px;
-        border-radius: 6px;
-        margin: 0 2px;
-    }
-
-    .dart {
-        background-color: #0175C2;
-        color: white;
-    }
-
-    .flutter {
-        background-color: #02569B;
-        color: white;
-    }
-
-    .python {
-        background-color: #3776AB;
-        color: white;
-    }
-
-    .vb {
-        background-color: #fee330;
-    }
-
-    .vbnet {
-        background-color: #512BD4;
-        color: white;
-    }
-
-    .shell {
-        background-color: #4EAA25;
-        color: white;
-    }
-</style> -->
-
-<span class="lang dart"
-    style="display: inline-block;margin: 0 4px;padding: 0 4px;border-radius: 6px;background-color: #0175C2;color: white;">Dart</span>
-<span class="lang flutter">Flutter</span>
-<span class="lang python">Python</span>
-<span class="lang vb">Visual Basic</span>
-<span class="lang vbnet">Visual Basic .NET</span>
-<span class="lang shell">POSIX Shell Script</span>
+<!-- <p>
+<img src="https://flat.badgen.net/badge/icon/Dart/?color=0175C2&icon=dart&label" alt="Dart">
+<img src="https://flat.badgen.net/badge/icon/Flutter/?color=02569B&icon=flutter&label" alt="Flutter">
+<img src="https://flat.badgen.net/badge/icon/Python/?color=3776AB&icon=python&label" alt="Python">
+<img src="https://flat.badgen.net/badge/Ｖ/Visual Basic/?color=fee330" alt="Visual Basic">
+<img src="https://flat.badgen.net/badge/icon/Visual Basic .NET/?color=512BD4&icon=.net&label" alt="Visual Basic .NET">
+<img src="https://flat.badgen.net/badge/icon/POSIX Shell Script/?color=4EAA25&icon=gnu bash&label" alt="POSIX Shell Script">
+</p> -->
 
 ### 作業系統
 
-<style>
-    .os {
-        display: inline-block;
-        padding: 0 6px;
-        border-radius: 6px;
-        margin: 0 2px;
-    }
+<!-- <p>
+<img src="https://flat.badgen.net/badge/icon/Red Hat Enterprise Linux/?color=ee0000&icon=red hat&label" alt="Red Hat Enterprise Linux">
+<img src="https://flat.badgen.net/badge/icon/SUSE Linux Enterprise/?color=73BA25&icon=suse&label" alt="SUSE Linux Enterprise">
+<img src="https://flat.badgen.net/badge/icon/Debian/?color=A81D33&icon=Debian&label" alt="Debian">
+<img src="https://flat.badgen.net/badge/田/Windows/?color=000000" alt="Windows">
+</p> -->
 
-    .rhel {
-        background-color: #ee0000;
-        color: white;
-    }
-
-    .sle {
-        background-color: #73BA25;
-        color: white;
-    }
-
-    .deb {
-        background-color: #A81D33;
-        color: white;
-    }
-
-    .win {
-        background-color: #000;
-        color: white;
-    }
-</style>
-
-<span class="os rhel">Red Hat Enterprise Linux</span>
-<span class="os sle">SUSE Linux Enterprise</span>
-<span class="os deb">Debian</span>
-<span class="os win">Windows</span>
+<!-- <details>
+    <summary>點開有驚喜</summary>
+    幹你媽懶趴三小 simpleicons.org<br>
+    Visual Basic 不給 icon 就算了 Windows，Microsoft，甚至 C# 都不給 icon<br>
+    結果一看 Shenzhen Metro 都有 icon<br>隔壁 Apple 甚至除了自己的品牌 icon 還有六個獨立的服務也有 icon<br>
+    你是在逗我笑嗎<br>
+    搞得我還要用一個「田」字充當 Windows 的圖標
+</details> -->
 
 ## 我做過些什麽？
 
