@@ -37,6 +37,12 @@
 <img src="https://flat.badgen.net/badge/icon/POSIX Shell Script/?color=4EAA25&icon=gnu bash&label" alt="POSIX Shell Script">
 </p> -->
 
+<img src="dart.svg" alt="" height="14px"> Dart
+<img src="flutter.svg" alt="" height="14px"> Flutter
+<img src="python.svg" alt="" height="14px"> Python
+<img src="visualbasic.svg" alt="" height="14px"> VisualBasic & VisualBasic .NET
+<img src="bash.svg" alt="" height="14px"> POSIX Shell
+
 ### 作業系統
 
 <!-- <p>
@@ -45,6 +51,11 @@
 <img src="https://flat.badgen.net/badge/icon/Debian/?color=A81D33&icon=Debian&label" alt="Debian">
 <img src="https://flat.badgen.net/badge/田/Windows/?color=000000" alt="Windows">
 </p> -->
+
+<img src="redhat.svg" alt="" height="14px"> Red Hat Enterprise Linux
+<img src="suse.svg" alt="" height="14px"> SUSE Linux Enterprise
+<img src="debian.svg" alt="" height="14px"> Debian
+<img src="windows.svg" alt="" height="14px"> Windows
 
 <!-- <details>
     <summary>點開有驚喜</summary>
