@@ -37,7 +37,7 @@
 
 ### 作業系統
 
-<p></p>
+<p>
 <img src="https://flat.badgen.net/badge/icon/Red Hat Enterprise Linux/?color=ee0000&icon=red hat&label" alt="Red Hat Enterprise Linux">
 <img src="https://flat.badgen.net/badge/icon/SUSE Linux Enterprise/?color=73BA25&icon=suse&label" alt="SUSE Linux Enterprise">
 <img src="https://flat.badgen.net/badge/icon/Debian/?color=A81D33&icon=Debian&label" alt="Debian">
