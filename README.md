@@ -26,21 +26,24 @@
 
 ### 編程語言
 
+<p>
 <img src="https://flat.badgen.net/badge/icon/Dart/?color=0175C2&icon=dart&label" alt="Dart">
 <img src="https://flat.badgen.net/badge/icon/Flutter/?color=02569B&icon=flutter&label" alt="Flutter">
 <img src="https://flat.badgen.net/badge/icon/Python/?color=3776AB&icon=python&label" alt="Python">
 <img src="https://flat.badgen.net/badge/Ｖ/Visual Basic/?color=fee330" alt="Visual Basic">
 <img src="https://flat.badgen.net/badge/icon/Visual Basic .NET/?color=512BD4&icon=.net&label" alt="Visual Basic .NET">
 <img src="https://flat.badgen.net/badge/icon/POSIX Shell Script/?color=4EAA25&icon=gnu bash&label" alt="POSIX Shell Script">
+</p>
 
 ### 作業系統
 
+<p></p>
 <img src="https://flat.badgen.net/badge/icon/Red Hat Enterprise Linux/?color=ee0000&icon=red hat&label" alt="Red Hat Enterprise Linux">
 <img src="https://flat.badgen.net/badge/icon/SUSE Linux Enterprise/?color=73BA25&icon=suse&label" alt="SUSE Linux Enterprise">
 <img src="https://flat.badgen.net/badge/icon/Debian/?color=A81D33&icon=Debian&label" alt="Debian">
 <img src="https://flat.badgen.net/badge/田/Windows/?color=000000" alt="Windows">
+</p>
 
-<br>
 <details>
     <summary>點開有驚喜</summary>
     幹你媽懶趴三小 simpleicons.org<br>
