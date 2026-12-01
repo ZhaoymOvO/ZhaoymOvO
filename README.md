@@ -28,7 +28,7 @@
 
 ### 編程語言
 
-<style>
+<!-- <style>
     .lang {
         display: inline-block;
         padding: 0 6px;
@@ -64,9 +64,10 @@
         background-color: #4EAA25;
         color: white;
     }
-</style>
+</style> -->
 
-<span class="lang dart">Dart</span>
+<span class="lang dart"
+    style="display: inline-block;margin: 0 4px;padding: 0 4px;border-radius: 6px;background-color: #0175C2;color: white;">Dart</span>
 <span class="lang flutter">Flutter</span>
 <span class="lang python">Python</span>
 <span class="lang vb">Visual Basic</span>
