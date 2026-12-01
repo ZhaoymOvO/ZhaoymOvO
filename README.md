@@ -17,11 +17,11 @@
 
 ## 我是誰？
 
-~~如果你想知道，你要自己去發現~~
+~~如果你想知道，你要自己去發現~~<br>
 不過講真，通過我的倉庫成分來認識我會比我自己講更直觀
 
-下面的編程語言是按照目前的使用頻率來排序的
-至於許可證，能用 MPL 的地方我會盡可能使用的
+下面的編程語言是按照目前的使用頻率來排序的<br>
+至於許可證，能用 MPL 的地方我會盡可能使用的<br>
 就請各位靠這些訊息來判斷我是什麽人吧
 
 ## 我會什麽？
@@ -37,10 +37,10 @@
 <img src="https://flat.badgen.net/badge/icon/POSIX Shell Script/?color=4EAA25&icon=gnu bash&label" alt="POSIX Shell Script">
 </p> -->
 
-<img src="dart.svg" alt="" height="14px"> Dart
-<img src="flutter.svg" alt="" height="14px"> Flutter
-<img src="python.svg" alt="" height="14px"> Python
-<img src="visualbasic.svg" alt="" height="14px"> VisualBasic & VisualBasic .NET
+<img src="dart.svg" alt="" height="14px"> Dart<br>
+<img src="flutter.svg" alt="" height="14px"> Flutter<br>
+<img src="python.svg" alt="" height="14px"> Python<br>
+<img src="visualbasic.svg" alt="" height="14px"> VisualBasic & VisualBasic .NET<br>
 <img src="bash.svg" alt="" height="14px"> POSIX Shell
 
 ### 作業系統
@@ -52,9 +52,9 @@
 <img src="https://flat.badgen.net/badge/田/Windows/?color=000000" alt="Windows">
 </p> -->
 
-<img src="redhat.svg" alt="" height="14px"> Red Hat Enterprise Linux
-<img src="suse.svg" alt="" height="14px"> SUSE Linux Enterprise
-<img src="debian.svg" alt="" height="14px"> Debian
+<img src="redhat.svg" alt="" height="14px"> Red Hat Enterprise Linux<br>
+<img src="suse.svg" alt="" height="14px"> SUSE Linux Enterprise<br>
+<img src="debian.svg" alt="" height="14px"> Debian<br>
 <img src="windows.svg" alt="" height="14px"> Windows
 
 <!-- <details>
@@ -80,7 +80,8 @@ Flutter<br>半棄坑狀態（因爲我想要的鼠標點點更新軟體已經做
 
 ## 目前的計劃是什麽？
 
-沒有計劃
+沒有計劃<br>
+因為AI震驚癱坐了
 
 <!--
 **ZhaoymOvO/ZhaoymOvO** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
