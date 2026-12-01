@@ -4,10 +4,12 @@
     大概是一個喜歡 ops 高過喜歡 dev 的不登校的（大專）學齡人士
     <br>
     <a href="mailto:zhaoym233@hotmail.com">
-        <img src="https://flat.badgen.net/badge/icon/zhaoym233@hotmail.com/?color=cyan&icon=mail.ru&label" alt="zhaoym233@hotmail.com">
+        <img src="https://flat.badgen.net/badge/icon/zhaoym233@hotmail.com/?color=cyan&icon=mail.ru&label"
+            alt="zhaoym233@hotmail.com">
     </a>
     <a href="mailto:zhaoym233@foxmail.com">
-        <img src="https://flat.badgen.net/badge/icon/zhaoym233@foxmail.com/?color=cyan&icon=mail.ru&label" alt="zhaoym233@foxmail.com">
+        <img src="https://flat.badgen.net/badge/icon/zhaoym233@foxmail.com/?color=cyan&icon=mail.ru&label"
+            alt="zhaoym233@foxmail.com">
     </a>
 </p>
 
@@ -15,51 +17,107 @@
 
 ## 我是誰？
 
-~~如果你想知道，你要自己去發現~~  
+~~如果你想知道，你要自己去發現~~
 不過講真，通過我的倉庫成分來認識我會比我自己講更直觀
 
-下面的編程語言是按照目前的使用頻率來排序的  
-至於許可證，能用 MPL 的地方我會盡可能使用的  
+下面的編程語言是按照目前的使用頻率來排序的
+至於許可證，能用 MPL 的地方我會盡可能使用的
 就請各位靠這些訊息來判斷我是什麽人吧
 
 ## 我會什麽？
 
 ### 編程語言
 
-<p>
-<img src="https://flat.badgen.net/badge/icon/Dart/?color=0175C2&icon=dart&label" alt="Dart">
-<img src="https://flat.badgen.net/badge/icon/Flutter/?color=02569B&icon=flutter&label" alt="Flutter">
-<img src="https://flat.badgen.net/badge/icon/Python/?color=3776AB&icon=python&label" alt="Python">
-<img src="https://flat.badgen.net/badge/Ｖ/Visual Basic/?color=fee330" alt="Visual Basic">
-<img src="https://flat.badgen.net/badge/icon/Visual Basic .NET/?color=512BD4&icon=.net&label" alt="Visual Basic .NET">
-<img src="https://flat.badgen.net/badge/icon/POSIX Shell Script/?color=4EAA25&icon=gnu bash&label" alt="POSIX Shell Script">
-</p>
+<style>
+    .lang {
+        display: inline-block;
+        padding: 0 6px;
+        border-radius: 6px;
+        margin: 0 2px;
+    }
+
+    .dart {
+        background-color: #0175C2;
+        color: white;
+    }
+
+    .flutter {
+        background-color: #02569B;
+        color: white;
+    }
+
+    .python {
+        background-color: #3776AB;
+        color: white;
+    }
+
+    .vb {
+        background-color: #fee330;
+    }
+
+    .vbnet {
+        background-color: #512BD4;
+        color: white;
+    }
+
+    .shell {
+        background-color: #4EAA25;
+        color: white;
+    }
+</style>
+
+<span class="lang dart">Dart</span>
+<span class="lang flutter">Flutter</span>
+<span class="lang python">Python</span>
+<span class="lang vb">Visual Basic</span>
+<span class="lang vbnet">Visual Basic .NET</span>
+<span class="lang shell">POSIX Shell Script</span>
 
 ### 作業系統
 
-<p>
-<img src="https://flat.badgen.net/badge/icon/Red Hat Enterprise Linux/?color=ee0000&icon=red hat&label" alt="Red Hat Enterprise Linux">
-<img src="https://flat.badgen.net/badge/icon/SUSE Linux Enterprise/?color=73BA25&icon=suse&label" alt="SUSE Linux Enterprise">
-<img src="https://flat.badgen.net/badge/icon/Debian/?color=A81D33&icon=Debian&label" alt="Debian">
-<img src="https://flat.badgen.net/badge/田/Windows/?color=000000" alt="Windows">
-</p>
+<style>
+    .os {
+        display: inline-block;
+        padding: 0 6px;
+        border-radius: 6px;
+        margin: 0 2px;
+    }
 
-<details>
-    <summary>點開有驚喜</summary>
-    幹你媽懶趴三小 simpleicons.org<br>
-    Visual Basic 不給 icon 就算了 Windows，Microsoft，甚至 C# 都不給 icon<br>
-    結果一看 Shenzhen Metro 都有 icon<br>隔壁 Apple 甚至除了自己的品牌 icon 還有六個獨立的服務也有 icon<br>
-    你是在逗我笑嗎<br>
-    歧視的有點過於明顯了<br>
-    對的對的我們開源社群實際上是世界上最包容的社群<br>
-    搞得我還要用一個「田」字充當 Windows 的圖標
-</details>
+    .rhel {
+        background-color: #ee0000;
+        color: white;
+    }
+
+    .sle {
+        background-color: #73BA25;
+        color: white;
+    }
+
+    .deb {
+        background-color: #A81D33;
+        color: white;
+    }
+
+    .win {
+        background-color: #000;
+        color: white;
+    }
+</style>
+
+<span class="os rhel">Red Hat Enterprise Linux</span>
+<span class="os sle">SUSE Linux Enterprise</span>
+<span class="os deb">Debian</span>
+<span class="os win">Windows</span>
 
 ## 我做過些什麽？
 
-- <ruby><a href="https://github.com/ZhaoymOvO/flutter_fluidsynth">Flutter FluidSynth</a><rt>SynthBox</rt></ruby><br>一個因爲 Timidity AE 在新系統上相容性很糟糕而誕生的，基於 FluidSynth 和 Flutter 的 Midi 播放器<br>理論與 iOS 和 Linux 相容但是未經實測，Windows、Android 和 macOS運行正常
+- <ruby><a href="https://github.com/ZhaoymOvO/flutter_fluidsynth">Flutter FluidSynth</a>
+    <rt>SynthBox</rt>
+</ruby><br>一個因爲 Timidity AE 在新系統上相容性很糟糕而誕生的，基於 FluidSynth 和 Flutter 的 Midi 播放器<br>理論與 iOS 和 Linux
+相容但是未經實測，Windows、Android 和 macOS運行正常
 - [CatnipGboard](https://github.com/ZhaoymOvO/CatnipGboard.cskin)<br>一個照搬 Gboard 佈局的元書輸入法皮膚
-- [win2get](https://github.com/ZhaoymOvO/win2get)<br>一個 winget GUI frontend<br>寫這個軟體的時候還沒嘗試 VisualBasic .NET，所以用的 Flutter<br>半棄坑狀態（因爲我想要的鼠標點點更新軟體已經做出來了）
+- [win2get](https://github.com/ZhaoymOvO/win2get)<br>一個 winget GUI frontend<br>寫這個軟體的時候還沒嘗試 VisualBasic .NET，所以用的
+Flutter<br>半棄坑狀態（因爲我想要的鼠標點點更新軟體已經做出來了）
 - [RubyMark](https://github.com/ZhaoymOvO/rubymark)<br>帶自定義Ruby語句的Markdown解釋器
 - <span style="color: #aaa;">……其他時尚小垃圾若干</span>
 
