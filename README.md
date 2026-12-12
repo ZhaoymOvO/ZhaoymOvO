@@ -26,92 +26,53 @@
 
 ## 我會什麽？
 
-
-<style>
-    #skills {
-        display: flex;
-        flex-direction: row;
-        max-width: 480px;
-    }
-
-    .skillColumn {
-     /* border: 1px solid bk; */
-        width: 50%;
-        padding: 0 4px;
-    }
-
-    .skill {
-        display: flex;
-        /* border: 1px solid black; */
-    }
-
-    .skillTitle {
-        margin-bottom: 4px;
-        display: block;
-        font-weight: bold;
-        border-bottom: 1px dotted black;
-    }
-
-    .skill>.image {
-        width: 14px;
-        margin-right: 4px;
-        text-align: center;
-    }
-
-    .skill>.image>img {
-        display: inline;
-        height: 14px;
-    }
-
-    .skill>div {
-        display: inline-block;
-        vertical-align: middle;
-    }
-</style>
-<div id="skills">
-    <div class="skillColumn">
-        <span class="skillTitle">語言</span>
-        <div class="skill">
-            <div class="image"><img src="dart.svg" alt=""></div>
-            <div class="name">Dart</div>
-        </div>
-        <div class="skill">
-            <div class="image"><img src="flutter.svg" alt=""></div>
-            <div class="name">Flutter</div>
-        </div>
-        <div class="skill">
-            <div class="image"><img src="python.svg" alt=""></div>
-            <div class="name">Python</div>
-        </div>
-        <div class="skill">
-            <div class="image"><img src="visualbasic.svg" alt=""></div>
-            <div class="name">VisualBasic & VisualBasic .NET</div>
-        </div>
-        <div class="skill">
-            <div class="image"><img src="bash.svg" alt=""></div>
-            <div class="name">POSIX Shell</div>
-        </div>
-    </div>
-    <div class="skillColumn">
-        <span class="skillTitle">系統</span>
-        <div class="skill">
-            <div class="image"><img src="redhat.svg" alt=""></div>
-            <div class="name">RedHat Enterprise Linux</div>
-        </div>
-        <div class="skill">
-            <div class="image"><img src="suse.svg" alt=""></div>
-            <div class="name">SUSE Linux Enterprise</div>
-        </div>
-        <div class="skill">
-            <div class="image"><img src="debian.svg" alt=""></div>
-            <div class="name">Debian</div>
-        </div>
-        <div class="skill">
-            <div class="image"><img src="windows.svg" alt=""></div>
-            <div class="name">Windows Server</div>
-        </div>
-    </div>
-</div>
+<table>
+    <tbody>
+        <tr>
+            <th colspan="2">編程語言</th>
+            <th colspan="2">作業系統</th>
+        </tr>
+        <tr>
+            <td style="width: 14px; text-align: center;"><img src="dart.svg" alt="" height="14px"
+                    style="display: inline;"></td>
+            <td>Dart</td>
+            <td style="width: 14px; text-align: center;"><img src="redhat.svg" alt="" height="14px"
+                    style="display: inline;"></td>
+            <td>RedHat Enterprise Linux</td>
+        </tr>
+        <tr>
+            <td style="width: 14px;text-align: center;"><img src="flutter.svg" alt="" height="14px"
+                    style="display: inline;"></td>
+            <td>Flutter</td>
+            <td style="width: 14px;text-align: center;"><img src="suse.svg" alt="" height="14px"
+                    style="display: inline;"></td>
+            <td>SUSE Linux Enterprise</td>
+        </tr>
+        <tr>
+            <td style="width: 14px;text-align: center;"><img src="python.svg" alt="" height="14px"
+                    style="display: inline;"></td>
+            <td>Python</td>
+            <td style="width: 14px;text-align: center;"><img src="debian.svg" alt="" height="14px"
+                    style="display: inline;"></td>
+            <td>Debian</td>
+        </tr>
+        <tr>
+            <td style="width: 14px;text-align: center;"><img src="visualbasic.svg" alt="" height="14px"
+                    style="display: inline;"></td>
+            <td>VisualBasic & VisualBasic .NET</td>
+            <td style="width: 14px;text-align: center;"><img src="windows.svg" alt="" height="14px"
+                    style="display: inline;"></td>
+            <td>Windows Server</td>
+        </tr>
+        <tr>
+            <td style="width: 14px;text-align: center;"><img src="bash.svg" alt="" height="14px"
+                    style="display: inline;"></td>
+            <td>POSIX Shell</td>
+            <td></td>
+            <td></td>
+        </tr>
+    </tbody>
+</table>
 
 <!-- <p>
 <img src="https://flat.badgen.net/badge/icon/Dart/?color=0175C2&icon=dart&label" alt="Dart">
