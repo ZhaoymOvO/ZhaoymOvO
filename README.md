@@ -26,7 +26,92 @@
 
 ## 我會什麽？
 
-### 編程語言
+
+<style>
+    #skills {
+        display: flex;
+        flex-direction: row;
+        max-width: 480px;
+    }
+
+    .skillColumn {
+     /* border: 1px solid bk; */
+        width: 50%;
+        padding: 0 4px;
+    }
+
+    .skill {
+        display: flex;
+        /* border: 1px solid black; */
+    }
+
+    .skillTitle {
+        margin-bottom: 4px;
+        display: block;
+        font-weight: bold;
+        border-bottom: 1px dotted black;
+    }
+
+    .skill>.image {
+        width: 14px;
+        margin-right: 4px;
+        text-align: center;
+    }
+
+    .skill>.image>img {
+        display: inline;
+        height: 14px;
+    }
+
+    .skill>div {
+        display: inline-block;
+        vertical-align: middle;
+    }
+</style>
+<div id="skills">
+    <div class="skillColumn">
+        <span class="skillTitle">語言</span>
+        <div class="skill">
+            <div class="image"><img src="dart.svg" alt=""></div>
+            <div class="name">Dart</div>
+        </div>
+        <div class="skill">
+            <div class="image"><img src="flutter.svg" alt=""></div>
+            <div class="name">Flutter</div>
+        </div>
+        <div class="skill">
+            <div class="image"><img src="python.svg" alt=""></div>
+            <div class="name">Python</div>
+        </div>
+        <div class="skill">
+            <div class="image"><img src="visualbasic.svg" alt=""></div>
+            <div class="name">VisualBasic & VisualBasic .NET</div>
+        </div>
+        <div class="skill">
+            <div class="image"><img src="bash.svg" alt=""></div>
+            <div class="name">POSIX Shell</div>
+        </div>
+    </div>
+    <div class="skillColumn">
+        <span class="skillTitle">系統</span>
+        <div class="skill">
+            <div class="image"><img src="redhat.svg" alt=""></div>
+            <div class="name">RedHat Enterprise Linux</div>
+        </div>
+        <div class="skill">
+            <div class="image"><img src="suse.svg" alt=""></div>
+            <div class="name">SUSE Linux Enterprise</div>
+        </div>
+        <div class="skill">
+            <div class="image"><img src="debian.svg" alt=""></div>
+            <div class="name">Debian</div>
+        </div>
+        <div class="skill">
+            <div class="image"><img src="windows.svg" alt=""></div>
+            <div class="name">Windows Server</div>
+        </div>
+    </div>
+</div>
 
 <!-- <p>
 <img src="https://flat.badgen.net/badge/icon/Dart/?color=0175C2&icon=dart&label" alt="Dart">
@@ -37,34 +122,12 @@
 <img src="https://flat.badgen.net/badge/icon/POSIX Shell Script/?color=4EAA25&icon=gnu bash&label" alt="POSIX Shell Script">
 </p> -->
 
-<img src="dart.svg" alt="" height="14px"> Dart<br>
-<img src="flutter.svg" alt="" height="14px"> Flutter<br>
-<img src="python.svg" alt="" height="14px"> Python<br>
-<img src="visualbasic.svg" alt="" height="14px"> VisualBasic & VisualBasic .NET<br>
-<img src="bash.svg" alt="" height="14px"> POSIX Shell
-
-### 作業系統
-
 <!-- <p>
 <img src="https://flat.badgen.net/badge/icon/Red Hat Enterprise Linux/?color=ee0000&icon=red hat&label" alt="Red Hat Enterprise Linux">
 <img src="https://flat.badgen.net/badge/icon/SUSE Linux Enterprise/?color=73BA25&icon=suse&label" alt="SUSE Linux Enterprise">
 <img src="https://flat.badgen.net/badge/icon/Debian/?color=A81D33&icon=Debian&label" alt="Debian">
 <img src="https://flat.badgen.net/badge/田/Windows/?color=000000" alt="Windows">
 </p> -->
-
-<img src="redhat.svg" alt="" height="14px"> Red Hat Enterprise Linux<br>
-<img src="suse.svg" alt="" height="14px"> SUSE Linux Enterprise<br>
-<img src="debian.svg" alt="" height="14px"> Debian<br>
-<img src="windows.svg" alt="" height="14px"> Windows
-
-<!-- <details>
-    <summary>點開有驚喜</summary>
-    幹你媽懶趴三小 simpleicons.org<br>
-    Visual Basic 不給 icon 就算了 Windows，Microsoft，甚至 C# 都不給 icon<br>
-    結果一看 Shenzhen Metro 都有 icon<br>隔壁 Apple 甚至除了自己的品牌 icon 還有六個獨立的服務也有 icon<br>
-    你是在逗我笑嗎<br>
-    搞得我還要用一個「田」字充當 Windows 的圖標
-</details> -->
 
 ## 我做過些什麽？
 
@@ -75,7 +138,8 @@
 - [CatnipGboard](https://github.com/ZhaoymOvO/CatnipGboard.cskin)<br>一個照搬 Gboard 佈局的元書輸入法皮膚
 - [win2get](https://github.com/ZhaoymOvO/win2get)<br>一個 winget GUI frontend<br>寫這個軟體的時候還沒嘗試 VisualBasic .NET，所以用的
 Flutter<br>半棄坑狀態（因爲我想要的鼠標點點更新軟體已經做出來了）
-- [RubyMark](https://github.com/ZhaoymOvO/rubymark)<br>帶自定義Ruby語句的Markdown解釋器
+- [RubyMark](https://github.com/ZhaoymOvO/rubymark)<br>帶自定義 Ruby 語句的 Markdown 解釋器
+- [prxymgmt](https://github.com/ZhaoymOvO/prxymgmt)<br>基於 Python 的 macOS system proxy CLI 管理器
 - <span style="color: #aaa;">……其他時尚小垃圾若干</span>
 
 ## 目前的計劃是什麽？
