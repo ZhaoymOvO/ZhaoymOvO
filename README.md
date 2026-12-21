@@ -101,7 +101,9 @@
 Flutter<br>半棄坑狀態（因爲我想要的鼠標點點更新軟體已經做出來了）
 - [RubyMark](https://github.com/ZhaoymOvO/rubymark)<br>帶自定義 Ruby 語句的 Markdown 解釋器
 - [prxymgmt](https://github.com/ZhaoymOvO/prxymgmt)<br>基於 Python 的 macOS system proxy CLI 管理器
-- <span style="color: #aaa;">……其他時尚小垃圾若干</span>
+- [FontGallery](https://github.com/ZhaoymOvO/FontGallery)<br>基於 Visual Basic .NET 的，類似 macOS FontBook 
+的本機字體查看器（當然 UI 大不一樣）<br>都怪某些字體顯示名稱和實際要調用的名稱完全不同
+- ……其他時尚小垃圾若干
 
 ## 目前的計劃是什麽？
 
