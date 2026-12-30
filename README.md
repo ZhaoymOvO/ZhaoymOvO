@@ -97,8 +97,6 @@
 </ruby><br>一個因爲 Timidity AE 在新系統上相容性很糟糕而誕生的，基於 FluidSynth 和 Flutter 的 Midi 播放器<br>理論與 iOS 和 Linux
 相容但是未經實測，Windows、Android 和 macOS運行正常
 - [CatnipGboard](https://github.com/ZhaoymOvO/CatnipGboard.cskin)<br>一個照搬 Gboard 佈局的元書輸入法皮膚
-- [win2get](https://github.com/ZhaoymOvO/win2get)<br>一個 winget GUI frontend<br>寫這個軟體的時候還沒嘗試 VisualBasic .NET，所以用的
-Flutter<br>半棄坑狀態（因爲我想要的鼠標點點更新軟體已經做出來了）
 - [RubyMark](https://github.com/ZhaoymOvO/rubymark)<br>帶自定義 Ruby 語句的 Markdown 解釋器
 - [prxymgmt](https://github.com/ZhaoymOvO/prxymgmt)<br>基於 Python 的 macOS system proxy CLI 管理器
 - [FontGallery](https://github.com/ZhaoymOvO/FontGallery)<br>基於 Visual Basic .NET 的，類似 macOS FontBook 
